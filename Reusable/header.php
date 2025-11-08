@@ -18,11 +18,12 @@
         }
         main {
             padding: 20px;
+            line-height: 1;
         }
     </style>
 </head>
 <body>
 <header>
-    <h2>My Simple PHP Site</h2>
+    <h2>PHP header i think :3</h2>
 </header>
 <main>
